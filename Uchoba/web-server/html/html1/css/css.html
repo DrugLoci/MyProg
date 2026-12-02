@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>История CSS — Фронтенд: история языков</title>
+    <!-- ПОДКЛЮЧЕНИЕ ВНЕШНЕГО CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="page-card">
+        <!-- НОВОГОДНЯЯ ШАПКА -->
+        <header class="new-year-header">
+            <h1 class="header-title">История CSS</h1>
+            <div class="header-sub">
+                <span>❄️ 2025 ❄️</span>
+                <span>🎨 каскадные таблицы</span>
+                <span>🌟 от таблиц до Grid</span>
+            </div>
+        </header>
+
+        <!-- ОСНОВНОЙ КОНТЕНТ -->
+        <main class="content">
+            <!-- ВСТУПЛЕНИЕ -->
+            <section class="section hero">
+                <h2>Что такое CSS</h2>
+                <p class="lead">
+                    <span class="highlight">CSS</span> (Cascading Style Sheets) — язык описания
+                    внешнего вида документа. Если HTML отвечает за структуру и смысл, то CSS
+                    решает, <strong>как это выглядит</strong>: цвета, шрифты, отступы, сетки,
+                    анимации и адаптивность под любые экраны.
+                </p>
+                <p>
+                    Без CSS веб был бы потоком чёрного текста на белом фоне. Именно стили
+                    превратили HTML-разметку в то, что мы привыкли называть современным сайтом.
+                </p>
+            </section>
+
+            <!-- ИСТОРИЧЕСКАЯ СПРАВКА -->
+            <section class="section">
+                <h2>Историческая справка</h2>
+                <p>
+                    CSS появился в <strong>1994 году</strong> благодаря Хокону Виуму Ли
+                    (Håkon Wium Lie). Идея была проста: отделить содержание от оформления,
+                    чтобы один и тот же HTML можно было показывать по-разному.
+                </p>
+                <p>
+                    В <strong>1996 году</strong> вышла рекомендация <strong>CSS1</strong> —
+                    первый официальный стандарт с базовыми свойствами: шрифты, цвета, отступы.
+                    В <strong>1998-м</strong> появился <strong>CSS2</strong>, добавивший
+                    позиционирование, медиа-типы и таблицы. Долгое время CSS2 оставался
+                    рабочей лошадкой веба.
+                </p>
+                <p>
+                    Настоящая революция случилась с <strong>CSS3</strong>, который развивался
+                    модулями: появились градиенты, тени, скругления, переходы, анимации,
+                    Flexbox и Grid. Сегодня CSS — это «живой стандарт» с постоянными
+                    обновлениями и новыми возможностями вроде контейнерных запросов и
+                    <span class="highlight">:has()</span>.
+                </p>
+            </section>
+
+            <!-- МЕТОДЫ ПРИМЕНЕНИЯ -->
+            <section class="section">
+                <h2>Методы применения</h2>
+                <p>
+                    CSS используется <span class="highlight">везде, где есть визуальный интерфейс</span>:
+                </p>
+                <ul class="app-list">
+                    <li>🌐 Вёрстка сайтов и приложений</li>
+                    <li>📱 Адаптивный дизайн (мобильные, планшеты)</li>
+                    <li>🎞️ Анимации и переходы</li>
+                    <li>🖼️ Оформление UI-компонентов</li>
+                    <li>📄 Печатные версии документов (@media print)</li>
+                    <li>🧩 Темизация (тёмная/светлая тема)</li>
+                </ul>
+                <p class="app-note">
+                    CSS неразрывно связан с HTML: разметка задаёт структуру, стили — облик.
+                </p>
+            </section>
+
+            <!-- ВОСТРЕБОВАННОСТЬ + ТОП -->
+            <section class="section">
+                <h2>Востребованность и топ подходов</h2>
+                <p>
+                    CSS остаётся <strong>базовым навыком</strong> фронтенд-разработчика.
+                    По данным Stack Overflow Developer Survey, HTML/CSS стабильно входят
+                    в топ-5 самых используемых технологий. Знание современных возможностей —
+                    <span class="highlight">Flexbox</span> и <span class="highlight">Grid</span> —
+                    сегодня обязательно для вёрстки.
+                </p>
+
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-number">96%</div>
+                        <div class="stat-label">сайтов используют CSS</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">№1</div>
+                        <div class="stat-label">среди языков стилей</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">20+</div>
+                        <div class="stat-label">модулей в CSS3</div>
+                    </div>
+                </div>
+
+                <p class="top-langs-title">
+                    🏆 Топ-5 подходов и технологий в CSS:
+                </p>
+                <ul class="top-langs">
+                    <li><span>1</span> Flexbox</li>
+                    <li><span>2</span> CSS Grid</li>
+                    <li><span>3</span> Sass / SCSS</li>
+                    <li><span>4</span> Tailwind CSS</li>
+                    <li><span>5</span> CSS-переменные</li>
+                </ul>
+                <p class="top-langs-note">
+                    * Flexbox и Grid — стандарт современной вёрстки, препроцессоры и
+                    utility-фреймворки ускоряют разработку.
+                </p>
+            </section>
+
+            <!-- КНОПКА ПЕРЕХОДА К JS -->
+            <div class="css-button-wrapper">
+                <a href="js/js.html" class="css-button" id="nextBtn">Теперь о JavaScript</a>
+            </div>
+
+            <div class="footer-note">
+                <i>❄️</i> CSS · история · новогоднее настроение <i>❄️</i>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

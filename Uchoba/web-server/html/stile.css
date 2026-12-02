@@ -1,0 +1,334 @@
+/* ---------- ОБЩИЕ СТИЛИ ---------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Roboto, system-ui, sans-serif;
+}
+
+body {
+    background: linear-gradient(145deg, #f9f5f0 0%, #f0ebe4 100%);
+    color: #1e1e2f;
+    line-height: 1.6;
+    padding: 2rem 1rem;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.page-card {
+    max-width: 1100px;
+    width: 100%;
+    background: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(8px);
+    border-radius: 48px 48px 32px 32px;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.35),
+                0 0 0 1px rgba(255, 255, 255, 0.6) inset;
+    overflow: hidden;
+    padding: 0 2rem 2.5rem 2rem;
+    transition: all 0.2s;
+}
+
+/* ---------- НОВОГОДНЯЯ ШАПКА ---------- */
+.new-year-header {
+    margin: 0 -2rem 2.5rem -2rem;
+    padding: 2.8rem 2rem 2.2rem 2rem;
+    background: radial-gradient(circle at 10% 20%, #e63946, #b71c1c 90%);
+    background-image:
+        radial-gradient(circle at 15% 30%, rgba(255, 215, 0, 0.4) 0%, transparent 25%),
+        radial-gradient(circle at 85% 70%, rgba(255, 255, 255, 0.35) 0%, transparent 30%),
+        repeating-linear-gradient(45deg, rgba(255, 255, 255, 0.1) 0px, rgba(255, 255, 255, 0.1) 2px, transparent 2px, transparent 10px);
+    border-bottom: 8px solid #d4af37;
+    border-radius: 48px 48px 40px 40px;
+    color: white;
+    text-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+    position: relative;
+    box-shadow: 0 8px 0 #7a1212, 0 12px 25px rgba(0, 0, 0, 0.3);
+}
+
+.new-year-header::before,
+.new-year-header::after {
+    content: "❄️";
+    position: absolute;
+    font-size: 3rem;
+    opacity: 0.8;
+    filter: drop-shadow(0 0 8px #fff8e0);
+    pointer-events: none;
+}
+
+.new-year-header::before {
+    top: 10px;
+    left: 25px;
+    transform: rotate(-15deg);
+    font-size: 3.2rem;
+}
+
+.new-year-header::after {
+    bottom: 10px;
+    right: 30px;
+    transform: rotate(25deg);
+    font-size: 2.8rem;
+}
+
+.header-title {
+    font-size: 3.4rem;
+    font-weight: 900;
+    letter-spacing: 2px;
+    text-align: center;
+    text-transform: uppercase;
+    background: linear-gradient(180deg, #fff9e6, #ffe484);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0 0 1px #ffd966, 0 0 1px #e6b800;
+    margin-bottom: 0.5rem;
+    line-height: 1.3;
+}
+
+.header-sub {
+    text-align: center;
+    font-size: 1.4rem;
+    font-weight: 400;
+    letter-spacing: 1px;
+    color: #fff7d6;
+    text-shadow: 0 2px 10px #a00;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.header-sub span {
+    background: rgba(255, 255, 255, 0.15);
+    padding: 0.15rem 1.2rem;
+    border-radius: 40px;
+    backdrop-filter: blur(3px);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    font-size: 1rem;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+}
+
+/* ---------- ОСНОВНОЙ КОНТЕНТ ---------- */
+.content {
+    display: flex;
+    flex-direction: column;
+    gap: 2.2rem;
+}
+
+.section {
+    background: rgba(255, 255, 255, 0.8);
+    border-radius: 32px;
+    padding: 1.8rem 2rem;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.05), 0 2px 0 #e0d6cc;
+    border: 1px solid #ffffff;
+    transition: transform 0.2s;
+}
+
+.section:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 16px 30px -10px rgba(0, 0, 0, 0.15), 0 0 0 1px #ffd966 inset;
+}
+
+/* Приветственный блок — чуть заметнее */
+.hero {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.95), rgba(255, 245, 220, 0.9));
+    border: 2px solid #ffd966;
+}
+
+h2 {
+    font-size: 2rem;
+    font-weight: 800;
+    color: #b71c1c;
+    border-left: 10px solid #d4af37;
+    padding-left: 1.2rem;
+    margin-bottom: 1.5rem;
+    text-shadow: 2px 2px 0 rgba(255, 215, 0, 0.15);
+    letter-spacing: -0.01em;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+h2::before {
+    content: "🎄";
+    font-size: 2rem;
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1));
+}
+
+.section p {
+    font-size: 1.1rem;
+    color: #2c2c3a;
+    margin-bottom: 1rem;
+}
+
+/* Вступительный абзац — крупнее */
+.lead {
+    font-size: 1.25rem !important;
+    line-height: 1.7;
+    color: #1e1e2f;
+}
+
+.highlight {
+    background: linear-gradient(120deg, #ffd966 0%, #ffd966 40%, #fff0b5 90%);
+    padding: 0.1rem 0.4rem;
+    border-radius: 12px;
+    font-weight: 600;
+    color: #3e2723;
+    border: 1px solid #d4af37;
+    white-space: nowrap;
+}
+
+/* ---------- СПИСКИ ---------- */
+.app-list {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem 1.5rem;
+    margin: 1rem 0 0.2rem;
+    padding-left: 0.5rem;
+}
+
+.app-list li {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    font-size: 1.05rem;
+}
+
+.app-note {
+    margin-top: 1rem;
+}
+
+/* ---------- КНОПКА (универсальная) ---------- */
+.css-button-wrapper {
+    text-align: center;
+    margin-top: 2.6rem;
+    margin-bottom: 0.8rem;
+    position: relative;
+}
+
+.css-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    background: linear-gradient(145deg, #b71c1c, #8b0000);
+    color: #ffffff;
+    font-size: 1.9rem;
+    font-weight: 800;
+    padding: 1.2rem 3.2rem;
+    border: none;
+    border-radius: 120px;
+    cursor: pointer;
+    text-decoration: none;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    box-shadow: 0 14px 0 #5e0e0e, 0 20px 30px -8px rgba(0, 0, 0, 0.5), 0 0 0 3px #ffd966 inset;
+    transition: all 0.08s linear;
+    text-shadow: 0 2px 0 #3a0808;
+    border: 1px solid #ffbf69;
+    transform: translateY(-2px);
+    width: fit-content;
+    margin: 0 auto;
+}
+
+.css-button:hover {
+    background: linear-gradient(145deg, #d32f2f, #a00000);
+    transform: translateY(0px);
+    box-shadow: 0 10px 0 #5e0e0e, 0 22px 35px -8px rgba(0, 0, 0, 0.6), 0 0 0 3px #ffe48f inset;
+}
+
+.css-button:active {
+    transform: translateY(8px);
+    box-shadow: 0 4px 0 #5e0e0e, 0 15px 25px -5px rgba(0, 0, 0, 0.5), 0 0 0 3px #ffd966 inset;
+}
+
+.css-button::before {
+    content: "🎨";
+    font-size: 2.2rem;
+    filter: drop-shadow(0 2px 0 #3a0808);
+}
+
+.css-button::after {
+    content: "✨";
+    font-size: 2rem;
+    filter: drop-shadow(0 2px 0 #3a0808);
+}
+
+/* ---------- ФУТЕР ---------- */
+.footer-note {
+    text-align: center;
+    margin-top: 2.2rem;
+    color: #b71c1c;
+    font-weight: 500;
+    font-size: 0.95rem;
+    background: rgba(255, 215, 0, 0.2);
+    padding: 0.6rem;
+    border-radius: 100px;
+    border: 1px dashed #d4af37;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.footer-note i {
+    font-style: normal;
+    background: #d4af37;
+    color: #1e1e2f;
+    padding: 0 0.5rem;
+    border-radius: 30px;
+    font-weight: 700;
+}
+
+/* ---------- СНЕЖИНКИ ПРИ КЛИКЕ ---------- */
+.snowflake {
+    position: fixed;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+    user-select: none;
+    z-index: 9999;
+    transform: translate(-50%, -50%);
+    animation-name: flyAway;
+    animation-timing-function: cubic-bezier(0.2, 0.6, 0.3, 1);
+    animation-fill-mode: forwards;
+    will-change: transform, opacity;
+    filter: drop-shadow(0 0 4px rgba(255, 255, 255, 0.9));
+}
+
+@keyframes flyAway {
+    0% {
+        transform: translate(-50%, -50%) rotate(0deg) scale(0.6);
+        opacity: 1;
+    }
+    15% {
+        transform: translate(-50%, -50%) rotate(0deg) scale(1.1);
+        opacity: 1;
+    }
+    100% {
+        transform: translate(calc(-50% + var(--dx)), calc(-50% + var(--dy)))
+                   rotate(var(--rot)) scale(0.3);
+        opacity: 0;
+    }
+}
+
+/* ---------- АДАПТИВ ---------- */
+@media (max-width: 700px) {
+    body { padding: 1rem 0.5rem; }
+    .page-card { padding: 0 1rem 1.5rem 1rem; border-radius: 32px; }
+    .new-year-header { margin: 0 -1rem 2rem -1rem; padding: 2rem 1rem 1.6rem 1rem; }
+    .header-title { font-size: 2.3rem; }
+    .header-sub { font-size: 1.1rem; }
+    h2 { font-size: 1.7rem; }
+    .lead { font-size: 1.1rem !important; }
+    .css-button { font-size: 1.3rem; padding: 1rem 1.8rem; gap: 8px; }
+    .css-button::before, .css-button::after { font-size: 1.7rem; }
+}
+
+@media (max-width: 450px) {
+    .header-title { font-size: 1.9rem; }
+}
