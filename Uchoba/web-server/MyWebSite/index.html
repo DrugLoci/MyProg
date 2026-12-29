@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Имя конторы — ремонт и сборка</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ШАПКА -->
+  <header class="header">
+    <div class="container header__inner">
+      <h1 class="header__title">Имя конторы</h1>
+      <p class="header__desc">
+        Вы попали в карточку товаров и услуг: ремонтированные ноутбуки, планшеты и телефоны,
+        а также подбор комплектующих и сборка ПК под ваши задачи.
+      </p>
+      <nav class="header__contacts">
+        <a href="https://vk.com/" target="_blank" rel="noopener" class="contact-link">ВКонтакте</a>
+        <a href="mailto:info@example.ru" class="contact-link">info@example.ru</a>
+        <a href="tel:+70000000000" class="contact-link contact-link--phone">+7 (000) 000-00-00</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ОСНОВНОЙ КОНТЕНТ -->
+  <main class="layout container">
+
+    <!-- ЦЕНТРАЛЬНЫЙ СТОЛБЕЦ С ТОВАРАМИ -->
+    <section class="feed">
+      <h2 class="feed__heading">Товары и услуги</h2>
+
+      <div class="feed__grid">
+
+        <article class="product-card">
+          <div class="product-card__image">
+            <img src="https://via.placeholder.com/400x260?text=Lenovo" alt="Ноутбук Lenovo" loading="lazy">
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__title">Ноутбук Lenovo ThinkPad T480</h3>
+            <p class="product-card__desc">Восстановленный, i5, 16 ГБ ОЗУ, SSD 512 ГБ. Гарантия 6 месяцев.</p>
+            <div class="product-card__footer">
+              <span class="product-card__price">32 000 ₽</span>
+              <a href="#" class="product-card__btn">Подробнее</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-card__image">
+            <img src="https://via.placeholder.com/400x260?text=HP" alt="Ноутбук HP" loading="lazy">
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__title">Ноутбук HP ProBook 450 G7</h3>
+            <p class="product-card__desc">Восстановленный, i7, 16 ГБ ОЗУ, SSD 1 ТБ. Проверен и готов к работе.</p>
+            <div class="product-card__footer">
+              <span class="product-card__price">48 500 ₽</span>
+              <a href="#" class="product-card__btn">Подробнее</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-card__image">
+            <img src="https://via.placeholder.com/400x260?text=Samsung" alt="Ноутбук Samsung" loading="lazy">
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__title">Ноутбук Samsung Galaxy Book2</h3>
+            <p class="product-card__desc">Восстановленный, i5, 8 ГБ ОЗУ, SSD 256 ГБ. Лёгкий и компактный.</p>
+            <div class="product-card__footer">
+              <span class="product-card__price">27 900 ₽</span>
+              <a href="#" class="product-card__btn">Подробнее</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-card__image">
+            <img src="https://via.placeholder.com/400x260?text=Tablet" alt="Планшет" loading="lazy">
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__title">Планшет Samsung Galaxy Tab A8</h3>
+            <p class="product-card__desc">Восстановленный, 64 ГБ, Wi-Fi. Проверен, без царапин.</p>
+            <div class="product-card__footer">
+              <span class="product-card__price">14 500 ₽</span>
+              <a href="#" class="product-card__btn">Подробнее</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-card__image">
+            <img src="https://via.placeholder.com/400x260?text=Phone" alt="Смартфон" loading="lazy">
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__title">Смартфон Xiaomi Redmi Note 11</h3>
+            <p class="product-card__desc">Восстановленный, 128 ГБ, аккумулятор новый.</p>
+            <div class="product-card__footer">
+              <span class="product-card__price">11 800 ₽</span>
+              <a href="#" class="product-card__btn">Подробнее</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-card__image">
+            <img src="https://via.placeholder.com/400x260?text=PC+Build" alt="Сборка ПК" loading="lazy">
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__title">Подбор комплектующих и сборка ПК</h3>
+            <p class="product-card__desc">Соберём ПК под ваш бюджет и задачи: работа, учёба, игры.</p>
+            <div class="product-card__footer">
+              <span class="product-card__price">от 2 000 ₽</span>
+              <a href="#" class="product-card__btn">Подробнее</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ПРАВЫЙ ЗАКРЕПЛЁННЫЙ БЛОК -->
+    <div class="sidebar-wrap">
+      <aside class="sidebar">
+
+        <div class="promo">
+          <h3 class="promo__title">Подбор комплектующих</h3>
+          <p class="promo__text">
+            Подберём комплектующие под ваш бюджет и задачи. Соберём и протестируем ПК —
+            вы получите готовое решение и гарантию.
+          </p>
+          <ul class="promo__list">
+            <li>Подбор по бюджету</li>
+            <li>Сборка и тестирование</li>
+            <li>Гарантия на работы</li>
+          </ul>
+          <a href="tel:+70000000000" class="promo__btn">Позвонить</a>
+        </div>
+
+        <div class="promo promo--buyout">
+          <h3 class="promo__title">Покупаем неисправную вычислительную технику</h3>
+          <p class="promo__text">
+            Скупаем нерабочие ноутбуки, планшеты, телефоны и комплектующие.
+            Оценим и выкупим даже после залития или падения.
+          </p>
+          <a href="tel:+70000000000" class="promo__btn">Позвонить</a>
+        </div>
+
+      </aside>
+    </div>
+
+  </main>
+
+  <!-- ПОДВАЛ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__about">
+        <h3 class="footer__title">Имя конторы</h3>
+        <p class="footer__text">
+          Ремонтированные ноутбуки, планшеты и телефоны, подбор комплектующих и сборка ПК.
+          Работаем для вас качественно и честно.
+        </p>
+        <p class="footer__city">Город: Ваш город</p>
+      </div>
+      <div class="footer__contacts">
+        <h4 class="footer__subtitle">Контакты</h4>
+        <a href="https://vk.com/" target="_blank" rel="noopener" class="footer__link">ВКонтакте</a>
+        <a href="mailto:info@example.ru" class="footer__link">info@example.ru</a>
+        <a href="tel:+70000000000" class="footer__link">+7 (000) 000-00-00</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
